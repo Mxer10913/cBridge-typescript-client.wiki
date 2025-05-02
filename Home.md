@@ -1,0 +1,2 @@
+Welcome to the cBridge-typescript-client wiki!
+[![NodeJS with Grunt](https://github.com/Mxer10913/cBridge-typescript-client/actions/workflows/npm-grunt.yml/badge.svg)](https://github.com/Mxer10913/cBridge-typescript-client/actions/workflows/npm-grunt.yml)
